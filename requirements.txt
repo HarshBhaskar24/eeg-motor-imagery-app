@@ -1,0 +1,9 @@
+streamlit
+mne
+numpy
+pandas
+scipy
+scikit-learn
+plotly
+joblib
+pyEDFlib

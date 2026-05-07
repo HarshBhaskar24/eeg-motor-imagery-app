@@ -1,0 +1,60 @@
+{
+  "dataset": "PhysioNet EEG Motor Movement/Imagery Dataset",
+  "runs_used": [
+    4,
+    8,
+    12
+  ],
+  "classes": {
+    "0": "imagined left fist",
+    "1": "imagined right fist"
+  },
+  "preprocessing": {
+    "bandpass_hz": [
+      8,
+      30
+    ],
+    "epoch_window_s": [
+      0,
+      4
+    ]
+  },
+  "features": [
+    "mu power (8-13 Hz)",
+    "beta power (13-30 Hz)",
+    "relative mu power",
+    "relative beta power",
+    "variance"
+  ],
+  "evaluation": "train_test_split fallback used because only one subject was available",
+  "Random Forest": {
+    "saved_file": "model_1.pkl",
+    "accuracy": 0.3333,
+    "f1_score": 0.3333,
+    "confusion_matrix": [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  },
+  "SVM": {
+    "saved_file": "model_2.pkl",
+    "accuracy": 0.5556,
+    "f1_score": 0.5556,
+    "confusion_matrix": [
+      [
+        3,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  }
+}
